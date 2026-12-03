@@ -7,3 +7,9 @@ grade-*.txt
 grade-report.txt
 run3.sha
 init-test-*.txt
+*-ls.txt
+sessdirs.txt
+mysession.txt
+bundle-dryrun*.txt
+commit-out.txt
+gitstatus.txt
