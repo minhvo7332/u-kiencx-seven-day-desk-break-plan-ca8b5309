@@ -1,0 +1,9 @@
+kit/
+req-*.json
+req-summary.json
+kit-list.txt
+pyerr.txt
+grade-*.txt
+grade-report.txt
+run3.sha
+init-test-*.txt
